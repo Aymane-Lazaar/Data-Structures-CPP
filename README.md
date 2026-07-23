@@ -98,8 +98,8 @@ Stack implementation built using the custom Dynamic Array.
 - Object-Oriented Programming (OOP)
 - Templates
 - Data Structures
-- Visual Studio
+- Visual Studio Code
 
 ## Author
 
-Ayman Lazaar
+Aymane Lazaar
